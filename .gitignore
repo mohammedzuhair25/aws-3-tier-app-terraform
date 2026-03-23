@@ -1,0 +1,36 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform variable files
+*.tfvars
+*.tfvars.json
+
+# Plan files
+*.tfplan
+plan.out
+
+# CLI config files
+.terraformrc
+terraform.rc
+
+# Sensitive / local env files
+.env
+.env.*
+*.pem
+*.key
+
+# macOS / Linux / editor
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+
